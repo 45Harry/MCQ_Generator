@@ -1,0 +1,2 @@
+[2025-08-05 12:11:01,097] 1025 httpx-INFO-HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2025-08-05 12:11:03,011] 1025 httpx-INFO-HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
